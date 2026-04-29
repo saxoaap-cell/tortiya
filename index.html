@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Torti YA - 58 años de tradición, sabor y calidad. Tortillas de maíz 100% nixtamalizado, totopos, tostadas y más. Desde 1968 en Tlaxcala.">
+    <meta name="keywords" content="tortillas, tortillería, maíz nixtamalizado, totopos, tostadas, Tlaxcala, Torti YA">
+    <title>Torti YA | ¡Qué gran tortilla! — Desde 1968</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ═══ NAVBAR ═══ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">T</div>
+                Torti <span>YA</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sucursales">Sucursales</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu" aria-label="Cerrar menú">&times;</button>
+        <a href="#inicio">Inicio</a>
+        <a href="#sucursales">Sucursales</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="inicio" class="hero">
+        <div class="hero-content fade-up">
+            <div class="hero-badge">Desde 1968</div>
+            <h1>Torti <span class="highlight">YA</span> <br>¡Qué gran <span class="highlight-green">tortilla!</span></h1>
+            <p>58 años de tradición, sabor y calidad. Tortillas de maíz 100% nixtamalizado hechas con el proceso tradicional que nos distingue.</p>
+            <div class="hero-buttons">
+                <a href="#sucursales" class="btn btn-primary">🏷️ Ver Precios</a>
+                <a href="https://wa.me/522464574367?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" class="btn btn-whatsapp">📲 Pedir Ahora</a>
+            </div>
+        </div>
+        <div class="hero-image slide-right">
+            <img src="assets/logo-tortiya.png" alt="Logo Torti YA — ¡Qué gran tortilla! Desde 1968">
+            <div class="hero-floating-card hfc-1">
+                <div class="card-icon">🌽</div>
+                <div>
+                    <strong>Maíz Nixtamalizado</strong><br>
+                    <small>100% Natural</small>
+                </div>
+            </div>
+            <div class="hero-floating-card hfc-2">
+                <div class="card-icon">⭐</div>
+                <div>
+                    <strong>Desde 1968</strong><br>
+                    <small>58 años de calidad</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SUCURSALES Y PRECIOS ═══ -->
+    <section id="sucursales" class="section sucursales-bg">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2>Sucursales y <span class="highlight">Precios</span></h2>
+                <p class="subtitle">Visítanos en nuestras dos ubicaciones en Santa María Acuitlapilco</p>
+            </div>
+
+            <div class="sucursales-grid">
+                <!-- Sucursal Libramiento -->
+                <div class="sucursal-card fade-up">
+                    <div class="sucursal-header">
+                        <h3>📍 Sucursal Libramiento</h3>
+                        <p>Tortilla de harina de maíz hechas a máquina</p>
+                    </div>
+                    <div class="sucursal-photo">
+                        <img src="assets/sucursal-libramiento.png" alt="Fachada de Sucursal Libramiento — Torti ¡YA! Tortillería Vázquez">
+                        <div class="sucursal-photo-overlay">
+                            <span>📸 Nuestra Sucursal</span>
+                        </div>
+                    </div>
+                    <div class="sucursal-body">
+                        <div class="sucursal-info">
+                            <div class="sucursal-info-item">
+                                <div class="info-icon">📍</div>
+                                <div>
+                                    <strong>Dirección</strong><br>
+                                    <a href="https://maps.app.goo.gl/QrGxH1N1Qh35A6167" target="_blank">Carretera Federal Puebla - Tlaxcala # 42, Santa María Acuitlapilco</a>
+                                </div>
+                            </div>
+                            <div class="sucursal-info-item">
+                                <div class="info-icon">🕐</div>
+                                <div>
+                                    <strong>Horarios</strong><br>
+                                    Lun-Vie 8am-6pm · Sáb 8am-3pm · Dom 8am-5pm
+                                </div>
+                            </div>
+                        </div>
+                        <table class="price-table">
+                            <caption>Lista de Precios</caption>
+                            <tr><td>Kilogramo sin envoltura</td><td><span class="price-tag">$25</span></td></tr>
+                            <tr><td>Envoltura de papel</td><td><span class="price-tag">$1</span></td></tr>
+                            <tr><td>Tortilla fría</td><td><span class="price-tag">$20</span></td></tr>
+                            <tr><td>Tortilla dura</td><td><span class="price-tag">$10</span></td></tr>
+                            <tr><td>Medida especial #11 / #12 / #14</td><td><span class="price-tag">$29</span></td></tr>
+                            <tr><td>Kilogramo de masa</td><td><span class="price-tag">$20</span></td></tr>
+                            <tr><td>Totopo / Tostada / Juliana</td><td><span class="price-tag">$35</span></td></tr>
+                        </table>
+                        <div class="sucursal-actions">
+                            <a href="https://wa.me/522464574367" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+                            <a href="https://maps.app.goo.gl/QrGxH1N1Qh35A6167" target="_blank" class="btn btn-secondary">🗺️ Ver Mapa</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sucursal Crucero -->
+                <div class="sucursal-card fade-up" style="transition-delay:0.15s">
+                    <div class="sucursal-header" style="background:linear-gradient(135deg, #14532d, #0f3d1c);">
+                        <h3>📍 Sucursal Crucero</h3>
+                        <p>Tortilla 100% de maíz nixtamalizado hechas a máquina</p>
+                    </div>
+                    <div class="sucursal-photo">
+                        <img src="assets/sucursal-crucero.png" alt="Fachada de Sucursal Crucero — Tortilla 100% de Maíz">
+                        <div class="sucursal-photo-overlay">
+                            <span>📸 Nuestra Sucursal</span>
+                        </div>
+                    </div>
+                    <div class="sucursal-body">
+                        <div class="sucursal-info">
+                            <div class="sucursal-info-item">
+                                <div class="info-icon">📍</div>
+                                <div>
+                                    <strong>Dirección</strong><br>
+                                    <a href="https://maps.app.goo.gl/jzHoMbdCmNUcGTa46?g_st=ac" target="_blank">Carretera Federal Tlaxcala - Puebla # 38, Santa María Acuitlapilco</a>
+                                </div>
+                            </div>
+                            <div class="sucursal-info-item">
+                                <div class="info-icon">🕐</div>
+                                <div>
+                                    <strong>Horarios</strong><br>
+                                    Lun-Dom 8am-6pm
+                                </div>
+                            </div>
+                        </div>
+                        <table class="price-table">
+                            <caption>Lista de Precios</caption>
+                            <tr><td>Kilogramo de tortilla caliente</td><td><span class="price-tag">$22</span></td></tr>
+                            <tr><td>Medida especial / #14</td><td><span class="price-tag">$25</span></td></tr>
+                            <tr><td>Tostada</td><td><span class="price-tag">$30</span></td></tr>
+                            <tr><td>Kilogramo de masa</td><td><span class="price-tag">$19</span></td></tr>
+                        </table>
+                        <!-- Campo Fino Card -->
+                        <div class="campofino-card">
+                            <div class="campofino-img">
+                                <img src="assets/campofino.png" alt="Harina de Maíz Campo Fino 36 - 20kg">
+                            </div>
+                            <div class="campofino-info">
+                                <span class="campofino-badge">Distribuidor Autorizado</span>
+                                <h4>Distribuidora Minsa Campo Fino</h4>
+                                <p>Harina de Maíz Nixtamalizada y Fortificada para preparar Masa — 20kg</p>
+                                <a href="https://wa.me/522461548719?text=Hola%2C%20me%20interesa%20la%20harina%20Campo%20Fino" target="_blank" class="btn btn-whatsapp" style="font-size:0.8rem; padding:0.5rem 1.2rem;">💬 WhatsApp: 2461548719</a>
+                            </div>
+                        </div>
+                        <div class="sucursal-actions">
+                            <a href="https://wa.me/522462171157" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+                            <a href="tel:+522463951169" class="btn btn-secondary">📞 Llamar</a>
+                            <a href="https://maps.app.goo.gl/jzHoMbdCmNUcGTa46?g_st=ac" target="_blank" class="btn btn-secondary">🗺️ Ver Mapa</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SERVICIOS ═══ -->
+    <section id="servicios" class="section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2>Nuestros <span class="highlight">Servicios</span></h2>
+                <p class="subtitle">Todo lo que necesitas para tu negocio o evento</p>
+            </div>
+
+            <div class="servicios-grid">
+                <div class="servicio-card fade-up">
+                    <div class="servicio-icon">📦</div>
+                    <h3>Venta Mayoreo</h3>
+                    <p>Precios especiales para restaurantes, taquerías y distribuidores.</p>
+                </div>
+                <div class="servicio-card fade-up" style="transition-delay:0.1s">
+                    <div class="servicio-icon">🚚</div>
+                    <h3>Entrega a Domicilio</h3>
+                    <p>Servicio en Santa María Acuitlapilco y alrededores.</p>
+                </div>
+                <div class="servicio-card fade-up" style="transition-delay:0.2s">
+                    <div class="servicio-icon">🎉</div>
+                    <h3>Pedidos para Eventos</h3>
+                    <p>Bodas, fiestas, bautizos y eventos sociales.</p>
+                </div>
+                <div class="servicio-card fade-up" style="transition-delay:0.3s">
+                    <div class="servicio-icon">🌮</div>
+                    <h3>Totopos, Sopes y Juliana</h3>
+                    <p>Productos adicionales disponibles para ti.</p>
+                </div>
+                <div class="servicio-card fade-up" style="transition-delay:0.4s">
+                    <div class="servicio-icon">🏭</div>
+                    <h3>Distribuidora Minsa Campo Fino</h3>
+                    <p>Calidad garantizada en cada producto.</p>
+                </div>
+                <div class="servicio-card fade-up" style="transition-delay:0.5s">
+                    <div class="servicio-icon">🤝</div>
+                    <h3>Red de Distribución</h3>
+                    <p>Tortilla precocida y caliente para tu negocio.</p>
+                </div>
+            </div>
+
+            <!-- Distribuimos Banner -->
+            <div class="distribuimos-banner fade-up">
+                <div>
+                    <h3>¿Te interesa vender nuestros productos?</h3>
+                    <p>Distribuimos tortilla precocida, tortilla caliente, totopos, tostadas, juliana y sopes. ¡Contáctanos!</p>
+                    <div class="distribuimos-tags">
+                        <span>Tortilla precocida</span>
+                        <span>Tortilla caliente</span>
+                        <span>Totopos</span>
+                        <span>Tostadas</span>
+                        <span>Juliana</span>
+                        <span>Sopes</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/522464574367?text=Hola%2C%20me%20interesa%20distribuir%20sus%20productos" target="_blank" class="btn btn-primary" style="background:var(--accent);color:#000;box-shadow:0 4px 14px rgba(234,179,8,0.4);">📲 Contáctanos</a>
+            </div>
+
+            <div class="trust-badge fade-up">
+                <strong>+20</strong>
+                <p>Negocios Confían en Nosotros</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ NOSOTROS ═══ -->
+    <section id="nosotros" class="section sucursales-bg">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2>La Tradición <span class="highlight">Desde 1968</span></h2>
+            </div>
+
+            <div class="nosotros-grid">
+                <div class="nosotros-text fade-up">
+                    <h3>De Tortillería Vázquez a <span class="highlight-green">Torti YA</span></h3>
+                    <p>Torti YA, antes Tortillería Vázquez, fue fundada en 1968 por la Sra. Rita Vázquez Cahuantzi, quien inició este negocio con una sola misión: llevar tortillas de la más alta calidad a cada mesa tlaxcalteca.</p>
+                    <p>Hoy, Torti YA es sinónimo de tradición, calidad y sabor auténtico. Cada tortilla que sale de nuestras máquinas lleva el cariño y dedicación de nuestra fundadora.</p>
+
+                    <div class="nosotros-stats">
+                        <div class="stat-item scale-in">
+                            <strong>2</strong>
+                            <span>Sucursales</span>
+                        </div>
+                        <div class="stat-item scale-in" style="transition-delay:0.1s">
+                            <strong>100%</strong>
+                            <span>Maíz Natural</span>
+                        </div>
+                        <div class="stat-item scale-in" style="transition-delay:0.2s">
+                            <strong>5+</strong>
+                            <span>Productos</span>
+                        </div>
+                        <div class="stat-item scale-in" style="transition-delay:0.3s">
+                            <strong>24/7</strong>
+                            <span>WhatsApp</span>
+                        </div>
+                    </div>
+
+                    <div class="tradition-card">
+                        <h4>🌽 58 Años Llevando Tradición</h4>
+                        <p>Utilizamos el proceso tradicional de nixtamalización, sin conservadores, solo maíz, agua y cal.</p>
+                    </div>
+                </div>
+
+                <div class="nosotros-image slide-right">
+                    <img src="assets/maquina-tortillas.png" alt="Máquina tortillera en acción — Torti YA">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PRODUCTOS ═══ -->
+    <section id="productos" class="section productos-bg">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2>Nuestros <span class="highlight">Productos</span></h2>
+                <p class="subtitle">Calidad restaurantera para tu mesa</p>
+            </div>
+
+            <div class="productos-grid">
+                <div class="producto-card fade-up">
+                    <div class="producto-card-img">
+                        <img src="assets/tortillas-bascula.png" alt="Tortillas de maíz 100% nixtamalizado en báscula">
+                    </div>
+                    <div class="producto-card-body">
+                        <h3>Maíz 100% Nixtamalizado</h3>
+                        <p>Suave, flexible y con el sabor auténtico de siempre. La tortilla tradicional que distingue a Torti YA.</p>
+                        <span class="producto-badge">⭐ Más vendida</span>
+                    </div>
+                </div>
+
+                <div class="producto-card fade-up" style="transition-delay:0.1s">
+                    <div class="producto-card-img">
+                        <img src="assets/taquera.png" alt="Tortilla taquera en medidas 11cm, 12cm, 14cm y 16cm">
+                    </div>
+                    <div class="producto-card-body">
+                        <h3>Taquera #11 #12 #14</h3>
+                        <p>Elige el tamaño que más se adapte a tus necesidades. Ideal para taquerías y restaurantes.</p>
+                        <span class="producto-badge">📏 Medida especial</span>
+                    </div>
+                </div>
+
+                <div class="producto-card fade-up" style="transition-delay:0.2s">
+                    <div class="producto-card-img">
+                        <img src="assets/totopos-tostadas.png" alt="Totopos, tostadas y juliana empacados">
+                    </div>
+                    <div class="producto-card-body">
+                        <h3>Totopos, Tostadas y Juliana</h3>
+                        <p>Crujientes y perfectos para acompañar tus platillos favoritos o como botana.</p>
+                        <span class="producto-badge">🌮 Complementos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACTO ═══ -->
+    <section id="contacto" class="section contacto-bg">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2>Información de <span class="highlight">Contacto</span></h2>
+                <p class="subtitle">Estamos para servirte. ¡Contáctanos por cualquier medio!</p>
+            </div>
+
+            <div class="contacto-grid">
+                <div class="contacto-info fade-up">
+                    <div class="contacto-item">
+                        <div class="contacto-icon">💬</div>
+                        <div>
+                            <h4>WhatsApp Principal</h4>
+                            <a href="https://wa.me/522464574367" target="_blank">246 457 4367</a>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <div class="contacto-icon">📞</div>
+                        <div>
+                            <h4>Teléfonos</h4>
+                            <p>
+                                <a href="tel:+522464574367">246 457 4367</a> · 
+                                <a href="tel:+522462171157">246 217 1157</a><br>
+                                <a href="tel:+522463951169">246 395 1169</a> · 
+                                <a href="tel:+522461548719">246 154 8719</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <div class="contacto-icon">📍</div>
+                        <div>
+                            <h4>Sucursales</h4>
+                            <p><a href="https://maps.app.goo.gl/QrGxH1N1Qh35A6167" target="_blank">Libramiento: Carretera Federal Puebla - Tlaxcala # 42, Sta. María Acuitlapilco</a></p>
+                            <p><a href="https://maps.app.goo.gl/jzHoMbdCmNUcGTa46?g_st=ac" target="_blank">Crucero: Carretera Federal Tlaxcala - Puebla # 38, Sta. María Acuitlapilco</a></p>
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <div class="contacto-icon">🕐</div>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lun-Sáb 6:00 AM - 6:00 PM<br>Domingo 6:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">T</div>
+                        Torti <span>YA</span>
+                    </a>
+                    <p>58 años de tradición, sabor y calidad en cada tortilla. Maíz 100% nixtamalizado.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sucursales</h4>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/QrGxH1N1Qh35A6167" target="_blank">Carr. Fed. Puebla - Tlaxcala #42</a></li>
+                        <li><a href="https://maps.app.goo.gl/jzHoMbdCmNUcGTa46?g_st=ac" target="_blank">Carr. Fed. Tlaxcala - Puebla #38</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li>Tortilla Tradicional</li>
+                        <li>Taquera #11 #12 #14</li>
+                        <li>Masa Nixtamalizada</li>
+                        <li>Totopos y Tostadas</li>
+                        <li>Mayoreo disponible</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="https://wa.me/522464574367" target="_blank">WhatsApp: 2464574367</a></li>
+                        <li><a href="tel:+522462171157">Tel: 2462171157</a></li>
+                        <li><a href="tel:+522463951169">Tel: 2463951169</a></li>
+                        <li><a href="tel:+522461548719">Tel: 2461548719</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Torti YA <span>¡Qué gran tortilla!</span> Desde 1968 | Sra. Rita Vázquez Cahuantzi</p>
+            <p style="margin-top:0.5rem;">Distribuidora Minsa Campo Fino · Maíz 100% Nixtamalizado</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
